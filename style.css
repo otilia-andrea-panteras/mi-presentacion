@@ -1,0 +1,40 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: black;
+  color: aliceblue;
+  list-style-type: none;
+  font-family: monospace;
+}
+
+html {
+  font-size: 16px;
+}
+
+.container {
+  width: 1000px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: auto;
+  padding: 2rem;
+  background: #000000;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 1) 0%,
+    rgba(84, 84, 84, 1) 49%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 750px;
+  margin: auto;
+  padding: 2rem;
+  border: 3px solid #333;
+  border-radius: 2rem;
+}
